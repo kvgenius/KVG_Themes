@@ -16,7 +16,7 @@ pip install tkthemes
 Clone the repository and install in development mode:
 
 ```bash
-git clone https://github.com/gerp93/KVG_Themes.git
+git clone https://github.com/kvgenius/KVG_Themes.git
 cd KVG_Themes
 pip install -e .
 ```

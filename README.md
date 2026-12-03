@@ -19,7 +19,7 @@ pip install tkthemes
 Or install from source:
 
 ```bash
-git clone https://github.com/gerp93/KVG_Themes.git
+git clone https://github.com/kvgenius/KVG_Themes.git
 cd KVG_Themes
 pip install -e .
 ```
@@ -285,4 +285,4 @@ Contributions are welcome! Feel free to:
 
 ## Credits
 
-Originally extracted from [KVGroove](https://github.com/gerp93/KVGroove) music player
+Originally extracted from [KVGroove](https://github.com/kvgenius/KVGroove) music player
