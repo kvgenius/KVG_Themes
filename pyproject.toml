@@ -31,9 +31,9 @@ classifiers = [
 dependencies = []
 
 [project.urls]
-"Homepage" = "https://github.com/gerp93/KVG_Themes"
-"Bug Tracker" = "https://github.com/gerp93/KVG_Themes/issues"
-"Source" = "https://github.com/gerp93/KVG_Themes"
+"Homepage" = "https://github.com/kvgenius/KVG_Themes"
+"Bug Tracker" = "https://github.com/kvgenius/KVG_Themes/issues"
+"Source" = "https://github.com/kvgenius/KVG_Themes"
 
 [project.optional-dependencies]
 dev = [
